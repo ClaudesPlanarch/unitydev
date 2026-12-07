@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="UnityDev Core: token-efficient Unity game development for Claude Code">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#0a2a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ee6c5"/>
+      <stop offset="1" stop-color="#5b8cff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ee6c5" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2ee6c5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#grid)"/>
+  <circle cx="250" cy="200" r="190" fill="url(#glow)"/>
+
+  <!-- isometric cube -->
+  <g transform="translate(250 200)" stroke-linejoin="round">
+    <polygon points="0,-110 95,-55 0,0 -95,-55" fill="#3ff5d4"/>
+    <polygon points="-95,-55 0,0 0,110 -95,55" fill="#1fb89f"/>
+    <polygon points="95,-55 0,0 0,110 95,55" fill="#147d70"/>
+    <polygon points="0,-110 95,-55 0,0 -95,-55" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M-95,-55 L-95,55 L0,110 L95,55 L95,-55" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+    <path d="M0,0 L0,110" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+    <text x="0" y="-42" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="34" font-weight="700" fill="#0b1020">&lt;/&gt;</text>
+  </g>
+
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="470" y="168" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="-1">UnityDev <tspan fill="url(#accent)">Core</tspan></text>
+    <text x="474" y="218" font-size="28" fill="#c9d4f0">Token-efficient Unity game development for Claude Code</text>
+    <g font-size="20" font-weight="600">
+      <rect x="474" y="252" width="170" height="40" rx="20" fill="#2ee6c5" fill-opacity="0.12" stroke="#2ee6c5" stroke-opacity="0.6"/>
+      <text x="559" y="278" text-anchor="middle" fill="#2ee6c5">project memory</text>
+      <rect x="656" y="252" width="190" height="40" rx="20" fill="#5b8cff" fill-opacity="0.12" stroke="#5b8cff" stroke-opacity="0.6"/>
+      <text x="751" y="278" text-anchor="middle" fill="#8fb0ff">context recovery</text>
+      <rect x="858" y="252" width="150" height="40" rx="20" fill="#f5b83f" fill-opacity="0.12" stroke="#f5b83f" stroke-opacity="0.6"/>
+      <text x="933" y="278" text-anchor="middle" fill="#f5c96a">Unity guards</text>
+      <rect x="1020" y="252" width="160" height="40" rx="20" fill="#e66bff" fill-opacity="0.12" stroke="#e66bff" stroke-opacity="0.6"/>
+      <text x="1100" y="278" text-anchor="middle" fill="#ee9bff">29 skills</text>
+    </g>
+    <text x="474" y="340" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" fill="#7f8db3">$ /unitydev:init "arcade rally racer for PC and mobile"</text>
+  </g>
+</svg>

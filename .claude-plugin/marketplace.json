@@ -1,0 +1,20 @@
+{
+  "name": "unitydev-marketplace",
+  "owner": {
+    "name": "UnityDev Core contributors"
+  },
+  "metadata": {
+    "description": "Marketplace for the UnityDev Core Claude Code plugin.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "unitydev",
+      "source": "./plugins/unitydev",
+      "description": "Token-efficient Unity game development: project memory, context recovery, Unity-aware guards, adaptive workflows and modular domain skills.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["unity", "gamedev", "csharp"]
+    }
+  ]
+}

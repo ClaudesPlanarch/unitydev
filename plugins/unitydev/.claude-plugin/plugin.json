@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "unitydev",
+  "version": "1.0.0",
+  "description": "UnityDev Core: token-efficient Unity game development. Persistent per-project memory, tiered context, compaction handoffs, Unity-aware read/write guards, ECO/BALANCED/MAX workflows and on-demand domain skills.",
+  "author": {
+    "name": "UnityDev Core contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "gamedev",
+    "csharp",
+    "memory",
+    "context",
+    "token-efficiency"
+  ],
+  "homepage": "https://github.com/ClaudesPlanarch/unitydev",
+  "repository": "https://github.com/ClaudesPlanarch/unitydev"
+}
